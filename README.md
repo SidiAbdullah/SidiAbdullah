@@ -1,19 +1,19 @@
 <h1 align="center">Hi 👋, I'm Sidi Abdullah</h1>
 
-<h3 align="center"> Junior Full Stack Developer | C# | .NET | JavaScript | SQL </h3>
+### Junior Full Stack Developer | C# | ASP.NET Core | JavaScript | TypeScript | SQL
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **self-taught Junior Full Stack Developer** focused on building practical web and desktop applications.
+I'm a **self-taught Junior Full Stack Developer** with 2+ years of experience building practical web and desktop applications.
 
-I enjoy understanding how systems work, building projects from scratch, and continuously improving my development skills.
+I enjoy understanding how systems work, building projects from scratch, and continuously improving my software development skills.
 
-* 💻 Focused on **C#, .NET, JavaScript, and SQL**
-* 🌐 Building **web and desktop applications**
-* ⚙️ Interested in **backend development, APIs, databases, and software architecture**
-* 🚀 Passionate about writing **clean, maintainable, and reliable code**
+- 💻 Focused on **C#, ASP.NET Core, JavaScript, TypeScript, and SQL**
+- 🌐 Building **full-stack web and desktop applications**
+- ⚙️ Interested in **backend development, REST APIs, databases, and software architecture**
+- 🚀 Passionate about writing **clean, maintainable, and reliable code**
 
 ---
 
