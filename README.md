@@ -1,6 +1,6 @@
-\<h1 align="center">Hi 👋, I'm Sidi Abdullah\</h1>
+<h1 align="center">Hi 👋, I'm Sidi Abdullah</h1>
 
-### Junior Full Stack .NET Developer | C# | ASP.NET Core | React | TypeScript | SQL Server
+<h3 align="center">Junior Full Stack .NET Developer | C# | ASP.NET Core | React | TypeScript | SQL Server</h3>
 
 ---
 
@@ -20,7 +20,44 @@ I enjoy understanding how systems work, solving problems, and building applicati
 
 ## 🛠️ Tech Stack
 
-\<p>   \<a href="[https://learn.microsoft.com/en-us/dotnet/csharp/](https://learn.microsoft.com/en-us/dotnet/csharp/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=cs](https://skillicons.dev/icons?i=cs)" />   \</a>   \<a href="[https://dotnet.microsoft.com/](https://dotnet.microsoft.com/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=dotnet](https://skillicons.dev/icons?i=dotnet)" />   \</a>   \<a href="[https://isocpp.org/](https://isocpp.org/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=cpp](https://skillicons.dev/icons?i=cpp)" />   \</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=js](https://skillicons.dev/icons?i=js)" />   \</a>   \<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=ts](https://skillicons.dev/icons?i=ts)" />   \</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/HTML](https://developer.mozilla.org/en-US/docs/Web/HTML)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=html](https://skillicons.dev/icons?i=html)" />   \</a>   \<a href="[https://developer.mozilla.org/en-US/docs/Web/CSS](https://developer.mozilla.org/en-US/docs/Web/CSS)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=css](https://skillicons.dev/icons?i=css)" />   \</a>   \<a href="[https://react.dev/](https://react.dev/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=react](https://skillicons.dev/icons?i=react)" />   \</a>   \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" />   \</a>   \<a href="[https://github.com/](https://github.com/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" />   \</a>   \<a href="[https://code.visualstudio.com/](https://code.visualstudio.com/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" />   \</a>   \<a href="[https://visualstudio.microsoft.com/](https://visualstudio.microsoft.com/)" target="\_blank">     \<img src="[https://skillicons.dev/icons?i=visualstudio](https://skillicons.dev/icons?i=visualstudio)" />   \</a> \</p>
+<p align="left">
+  <a href="https://learn.microsoft.com/en-us/dotnet/csharp/">
+    <img src="https://skillicons.dev/icons?i=cs" alt="C#" />
+  </a>
+  <a href="https://dotnet.microsoft.com/">
+    <img src="https://skillicons.dev/icons?i=dotnet" alt=".NET" />
+  </a>
+  <a href="https://isocpp.org/">
+    <img src="https://skillicons.dev/icons?i=cpp" alt="C++" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">
+    <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" />
+  </a>
+  <a href="https://www.typescriptlang.org/">
+    <img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML">
+    <img src="https://skillicons.dev/icons?i=html" alt="HTML" />
+  </a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS">
+    <img src="https://skillicons.dev/icons?i=css" alt="CSS" />
+  </a>
+  <a href="https://react.dev/">
+    <img src="https://skillicons.dev/icons?i=react" alt="React" />
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" alt="Git" />
+  </a>
+  <a href="https://github.com/">
+    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" />
+  </a>
+  <a href="https://code.visualstudio.com/">
+    <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" />
+  </a>
+  <a href="https://visualstudio.microsoft.com/">
+    <img src="https://skillicons.dev/icons?i=visualstudio" alt="Visual Studio" />
+  </a>
+</p>
 
 **Backend:** ASP.NET Core, Entity Framework Core, ADO.NET, REST APIs
 
@@ -41,7 +78,7 @@ I enjoy understanding how systems work, solving problems, and building applicati
 - 🔌 RESTful APIs and Backend Services
 - 🖥️ Desktop Applications
 - 🗄️ Database-Driven Applications
-- 🔐 Secure and Scalable Backend Systems
+- 🔐 Secure Backend Systems
 
 ---
 
@@ -51,6 +88,6 @@ I enjoy understanding how systems work, solving problems, and building applicati
 
 ---
 
-\<p align="center">
-&#x20; ⭐ Feel free to explore my repositories.
-\</p>
+<p align="center">
+  ⭐ Feel free to explore my repositories.
+</p>
