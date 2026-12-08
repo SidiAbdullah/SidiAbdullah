@@ -65,7 +65,7 @@ I enjoy understanding how systems work, solving problems, and building applicati
 
 **Databases:** SQL Server, IndexedDB
 
-**Security & Architecture:** JWT Authentication, Role-Based Authorization, Rate Limiting, Logging, Dependency Injection
+**Security & Architecture:** JWT Authentication, Role-Based Authorization, Rate Limiting, Logging
 
 **Tools:** Git, GitHub, Visual Studio, VS Code
 
@@ -74,7 +74,6 @@ I enjoy understanding how systems work, solving problems, and building applicati
 ## 🚀 What I Build
 
 - 🌐 Full-Stack Web Applications
-- 🛒 E-Commerce & Store Management Systems
 - 🔌 RESTful APIs and Backend Services
 - 🖥️ Desktop Applications
 - 🗄️ Database-Driven Applications
