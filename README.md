@@ -61,7 +61,7 @@ I enjoy understanding how systems work, solving problems, and building applicati
 
 **Backend:** ASP.NET Core, Entity Framework Core, ADO.NET, REST APIs
 
-**Frontend:** React, TypeScript, JavaScript, HTML, CSS
+**Frontend:** React, TypeScript, JavaScript, HTML, CSS, Tailwind css
 
 **Databases:** SQL Server, IndexedDB
 
